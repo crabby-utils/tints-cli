@@ -1,17 +1,34 @@
 # tints-cli
 
-A Rust CLI that generates Tailwind-style color palettes (50-950) from a single input hex color. Inspired by [tints.dev](https://tints.dev).
+A Rust CLI that generates Tailwind-style color palettes (50-950) from a single input hex color.
+
+> **Attribution**: This project's palette generation algorithm is inspired by [tints.dev](https://tints.dev) by Simon Stenbäck.
+
+## Why
+
+I wanted a tool to generate consistent CSS color palettes from a single brand color. The [tints.dev](https://tints.dev) approach of creating 11 shades (50-950) is useful beyond Tailwind—it's a solid system for any design work.
+
+More importantly, I wanted this accessible to coding agents. CLI tools are more efficient for AI-assisted workflows than browser-based alternatives:
+
+> *"CLI invocations are more token-efficient: they avoid loading large tool schemas and verbose accessibility trees into the model context, allowing agents to act through concise, purpose-built commands."*
+> — Microsoft Playwright MCP documentation
+
+A coding agent can run `tints-cli 3B82F6 -o css -n primary` and get exactly what it needs without navigating a web UI.
 
 ## Installation
 
+From crates.io:
+
 ```bash
-cargo install --path .
+cargo install tints-cli
 ```
 
 Or build from source:
 
 ```bash
-cargo build --release
+git clone https://github.com/darrenmothersele/tints-cli.git
+cd tints-cli
+cargo install --path .
 ```
 
 ## Usage

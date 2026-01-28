@@ -4,6 +4,9 @@ version = "0.1.0"
 edition = "2021"
 description = "Generate Tailwind-style color palettes from a single hex color"
 license = "MIT"
+repository = "https://github.com/darrenmothersele/tints-cli"
+keywords = ["tailwind", "color", "palette", "css", "cli"]
+categories = ["command-line-utilities", "development-tools"]
 
 [dependencies]
 clap = { version = "4.5", features = ["derive"] }
